@@ -2,7 +2,7 @@
 <!--
     LMS repository for Soloist Connect.
     Users add this URL in LMS Settings > Plugins > Additional Repositories:
-      https://raw.githubusercontent.com/osdieman/Spotify-Soloist-LMS/main/repo.xml
+      https://raw.githubusercontent.com/melomane63/Spotify-Soloist-LMS/main/repo.xml
     tools/make-release.sh updates version, sha and url for each release.
 -->
 <extensions>
