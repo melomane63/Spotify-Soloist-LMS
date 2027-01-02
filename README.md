@@ -113,9 +113,13 @@ foonerd publishes the shim for both: `arm64` for 64-bit, `armhf` for 32-bit
 (`$SHIM` from step 3 picks the right one):
 
 ```
+case "$(uname -m)" in
+aarch64) SHIM=arm64 ;;
+armv7l) SHIM=armhf ;;
+esac
 mkdir -p /mnt/mmcblk0p2/tce/soloist-prototype/shim
-curl -fL -o /mnt/mmcblk0p2/tce/soloist-prototype/shim/libpulse.so.0 \
-  https://raw.githubusercontent.com/foonerd/alsa_soloist_connect/main/soloist_connect/alsa-lib/$SHIM/libpulse.so.0
+curl -fL -o /mnt/mmcblk0p2/tce/soloist-prototype/shim/libpulse.so.0
+https://github.com/foonerd/alsa_soloist_connect/releases/download/shim-v0.2.17/libpulse-$SHIM.so.0
 ls -l /mnt/mmcblk0p2/tce/soloist-prototype/shim/
 ```
 
