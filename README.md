@@ -110,7 +110,6 @@ You only do this once: from then on the plugin keeps Soloist up to date itself
 ### 4. Download the Pulse shim
 
 foonerd publishes the shim for both: `arm64` for 64-bit, `armhf` for 32-bit
-(`$SHIM` from step 3 picks the right one):
 
 ```
 case "$(uname -m)" in
